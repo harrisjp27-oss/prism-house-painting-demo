@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prism House Painting | Premium Painter Demo</title>
+    <meta name="description" content="A premium painting company demo website for residential and commercial painters.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="paint-cursor" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Prism House Painting home">
+        <span class="brand-mark"></span>
+        <span>
+          <strong>Prism House Painting</strong>
+          <small>Interior + exterior color craft</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#quote">Quote</a>
+      </nav>
+      <a class="header-call" href="tel:+16035550193">Call</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-bg">
+          <img src="assets/painter-hero.png" alt="Freshly painted premium interior with painter tools and color swatches">
+          <span class="wash wash-one"></span>
+          <span class="wash wash-two"></span>
+          <span class="wash wash-three"></span>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Manchester, Bedford, Hooksett, and nearby towns</p>
+          <h1>Rooms that feel designed, not just painted.</h1>
+          <p class="hero-copy">Premium interior and exterior painting with crisp lines, guided color choices, and a cleaner quote process for busy homeowners.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#quote">Request a Color Consult</a>
+            <a class="button ghost" href="#work">See Transformations</a>
+          </div>
+          <div class="hero-proof" aria-label="Company highlights">
+            <span><strong>4.9</strong> average rating</span>
+            <span><strong>2-year</strong> workmanship promise</span>
+            <span><strong>48 hr</strong> quote turnaround</span>
+          </div>
+        </div>
+        <div class="color-deck" aria-label="Featured paint palette">
+          <span style="--swatch:#0e5f64"></span>
+          <span style="--swatch:#e26857"></span>
+          <span style="--swatch:#f0b45b"></span>
+          <span style="--swatch:#f7f0e3"></span>
+          <span style="--swatch:#202327"></span>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Service highlights">
+        <div>
+          <span>Cabinet refinishing</span>
+          <span>Exterior repainting</span>
+          <span>Color consultations</span>
+          <span>Drywall touchups</span>
+          <span>Commercial refreshes</span>
+          <span>Lead-safe prep</span>
+        </div>
+      </section>
+
+      <section class="section intro">
+        <div>
+          <p class="eyebrow">Not a paint crew. A finish studio.</p>
+          <h2>Every quote comes with a clear scope, a real schedule, and a finish plan.</h2>
+        </div>
+        <p>Prism helps homeowners choose the right color, protect the home during prep, and understand exactly what happens before the first brush touches the wall.</p>
+      </section>
+
+      <section class="section transformations" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Before + After</p>
+          <h2>Drag the room from tired to finished.</h2>
+        </div>
+        <div class="reveal-card">
+          <div class="room before-room">
+            <div class="wall"></div>
+            <div class="baseboard"></div>
+            <div class="sofa"></div>
+            <span>Before</span>
+          </div>
+          <div class="room after-room">
+            <div class="wall"></div>
+            <div class="baseboard"></div>
+            <div class="sofa"></div>
+            <span>After</span>
+          </div>
+          <input class="reveal-slider" type="range" min="8" max="92" value="56" aria-label="Compare before and after painting">
+          <div class="reveal-handle" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>Paint work built around how people actually live.</h2>
+        </div>
+        <div class="service-grid">
+          <article>
+            <span class="service-icon interior"></span>
+            <h3>Interior Painting</h3>
+            <p>Walls, trim, ceilings, accent rooms, stairwells, and high-touch spaces with clean daily wrap-up.</p>
+          </article>
+          <article>
+            <span class="service-icon exterior"></span>
+            <h3>Exterior Painting</h3>
+            <p>Prep-heavy exterior repaints with siding, shutters, doors, decks, and weather-aware scheduling.</p>
+          </article>
+          <article>
+            <span class="service-icon cabinets"></span>
+            <h3>Cabinet Refinishing</h3>
+            <p>Smooth cabinet finishes, hardware swaps, sample boards, and careful kitchen protection.</p>
+          </article>
+          <article>
+            <span class="service-icon color"></span>
+            <h3>Color Direction</h3>
+            <p>Palette guidance using lighting, flooring, trim, furniture, and resale goals before paint is ordered.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section proof-band">
+        <div class="proof-copy">
+          <p class="eyebrow">Quote Confidence</p>
+          <h2>See your project before it starts.</h2>
+          <p>Every proposal includes prep notes, finish recommendations, room-by-room line items, and a digital palette board.</p>
+        </div>
+        <div class="quote-preview" aria-label="Example painting quote preview">
+          <div class="quote-top">
+            <span></span>
+            <strong>Project Preview</strong>
+          </div>
+          <div class="quote-row"><span>Living room walls</span><strong>Matte finish</strong></div>
+          <div class="quote-row"><span>Trim + windows</span><strong>Satin enamel</strong></div>
+          <div class="quote-row"><span>Accent color</span><strong>Deep Harbor</strong></div>
+          <div class="quote-progress"><span></span></div>
+        </div>
+      </section>
+
+      <section class="section gallery">
+        <div class="gallery-track" aria-label="Painting project gallery">
+          <article class="gallery-item item-one"><span>Kitchen cabinet refresh</span></article>
+          <article class="gallery-item item-two"><span>Historic exterior repaint</span></article>
+          <article class="gallery-item item-three"><span>Calm bedroom palette</span></article>
+          <article class="gallery-item item-four"><span>Retail suite weekend turn</span></article>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews">
+        <div class="section-heading">
+          <p class="eyebrow">Homeowner Notes</p>
+          <h2>The details people remember after the paint dries.</h2>
+        </div>
+        <div class="review-grid">
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>They helped us pick a color that worked in morning and evening light. The edges around the trim are perfect.</p>
+            <strong>Marissa K.</strong>
+          </article>
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>Every day ended clean. We never felt like our house was taken over, and the final walkthrough was thorough.</p>
+            <strong>Daniel R.</strong>
+          </article>
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>The quote was clear, the schedule held, and our exterior looks completely different from the street.</p>
+            <strong>Priya S.</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section quote-section" id="quote">
+        <div class="quote-copy">
+          <p class="eyebrow">Start With A Room</p>
+          <h2>Tell us what needs a better finish.</h2>
+          <p>Share the project type, timeline, and a few photos. We will send next steps and a simple range before scheduling a walkthrough.</p>
+        </div>
+        <form class="quote-form">
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name">
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" autocomplete="tel">
+          </label>
+          <label>
+            Project type
+            <select name="project">
+              <option>Interior painting</option>
+              <option>Exterior painting</option>
+              <option>Cabinet refinishing</option>
+              <option>Color consultation</option>
+            </select>
+          </label>
+          <label>
+            Timeline
+            <select name="timeline">
+              <option>As soon as possible</option>
+              <option>Within 30 days</option>
+              <option>1-3 months</option>
+              <option>Just planning</option>
+            </select>
+          </label>
+          <label class="full">
+            What are we painting?
+            <textarea name="message" rows="4"></textarea>
+          </label>
+          <button class="button primary full" type="submit">Request Quote</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <strong>Prism House Painting</strong>
+      <span>Demo website by 603 Web Studio</span>
+    </footer>
+
+    <div class="mobile-actions" aria-label="Mobile quick actions">
+      <a href="tel:+16035550193">Call</a>
+      <a href="#quote">Quote</a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
